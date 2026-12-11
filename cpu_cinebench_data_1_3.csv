@@ -52,35 +52,36 @@
 51,Desktop,Ryzen 7 5800X,483,3448,8(8P),142 W
 52,Desktop,Core i5 13400F,551,3442,10(4E + 6P),148 W
 53,Laptop,Ryzen AI 7 350,642,3390,8(4E + 4P),null
-54,Laptop,M1 Pro,444,3334,10(2E + 8P),null
-55,Laptop,Ryzen 7 8745HS,536,3317,8(8P),null
-56,Desktop,Ryzen 7 5700X,477,3191,8(8P),88 W
-57,Laptop,Core i5 13450HX,540,3145,10(4E + 6P),157 W
-58,Desktop,Ryzen 5 7600,597,3144,6(6P),88 W
-59,Laptop,Ryzen 7 6800H,437,3117,8(8P),null
-60,Laptop,Core Ultra 7 355,475,2606,8(4E + 4P),55 W
-61,Laptop,Core Ultra 5 325,453,2539,8(4E + 4P),55 W
-62,Desktop,Ryzen 5 5600X,459,2477,6(6P),88 W
-63,Laptop,Ryzen 7 4800H,300,2472,8(8P),null
-64,Desktop,Ryzen 5 5500,424,2421,6(6P),null
-65,Desktop,Ryzen 5 5600,443,2376,6(6P),null
-66,Laptop,Core i5 12450HX,509,2322,8(4E + 4P),157 W
-67,Desktop,Ryzen 5 5600G,409,2218,6(6P),88 W
-68,Desktop,Core i7 8700,394,2122,6(6P),null
-69,Desktop,Core i5 14500,409,2104,14(8E + 6P),154 W
-70,Desktop,Core i3 13100F,730,2072,4(4P),89 W
-71,Desktop,Ryzen 5 3600,388,2039,6(6P),null
-72,Desktop,Core i5 10400F,353,1994,6(6P),null
-73,Laptop,Core i7 11800H,392,1974,8(8P),null
-74,Laptop,Ryzen 7 5700U,393,1943,8(8P),null
-75,Laptop,Ryzen 5 150,424,1935,6(6P),null
-76,Desktop,Core i5 12400,295,1710,6(6P),117 W
-77,Laptop,Core i5 13420H,384,1546,8(4E + 4P),95 W
-78,Laptop,A18 Pro (MacBook),472,1505,6(4E + 2P),null
-79,Laptop,Core i5 11320H,561,1227,4(4P),null
-80,Desktop,Ryzen 3 4300G,688,1067,4(4P),null
-81,Laptop,Core i5 1235U,400,1046,10(8E + 2P),55 W
-82,Laptop,Core i5 8350U,450,944,4(4P),null
-83,Laptop,Core i7 1165G7,588,911,4(4P),null
-84,Laptop,Core 5 330,112,569,6(4E + 2P),35 W
-85,Laptop,Core 5 320,113,566,6(4E + 2P),35 W
+54,Laptop,Ryzen 9 270,567,3337,8(8P),null
+55,Laptop,M1 Pro,444,3334,10(2E + 8P),null
+56,Laptop,Ryzen 7 8745HS,536,3317,8(8P),null
+57,Desktop,Ryzen 7 5700X,477,3191,8(8P),88 W
+58,Laptop,Core i5 13450HX,540,3145,10(4E + 6P),157 W
+59,Desktop,Ryzen 5 7600,597,3144,6(6P),88 W
+60,Laptop,Ryzen 7 6800H,437,3117,8(8P),null
+61,Laptop,Core Ultra 7 355,475,2606,8(4E + 4P),55 W
+62,Laptop,Core Ultra 5 325,453,2539,8(4E + 4P),55 W
+63,Desktop,Ryzen 5 5600X,459,2477,6(6P),88 W
+64,Laptop,Ryzen 7 4800H,300,2472,8(8P),null
+65,Desktop,Ryzen 5 5500,424,2421,6(6P),null
+66,Desktop,Ryzen 5 5600,443,2376,6(6P),null
+67,Laptop,Core i5 12450HX,509,2322,8(4E + 4P),157 W
+68,Desktop,Ryzen 5 5600G,409,2218,6(6P),88 W
+69,Desktop,Core i7 8700,394,2122,6(6P),null
+70,Desktop,Core i5 14500,409,2104,14(8E + 6P),154 W
+71,Desktop,Core i3 13100F,730,2072,4(4P),89 W
+72,Desktop,Ryzen 5 3600,388,2039,6(6P),null
+73,Desktop,Core i5 10400F,353,1994,6(6P),null
+74,Laptop,Core i7 11800H,392,1974,8(8P),null
+75,Laptop,Ryzen 7 5700U,393,1943,8(8P),null
+76,Laptop,Ryzen 5 150,424,1935,6(6P),null
+77,Desktop,Core i5 12400,295,1710,6(6P),117 W
+78,Laptop,Core i5 13420H,384,1546,8(4E + 4P),95 W
+79,Laptop,A18 Pro (MacBook),472,1505,6(4E + 2P),null
+80,Laptop,Core i5 11320H,561,1227,4(4P),null
+81,Desktop,Ryzen 3 4300G,688,1067,4(4P),null
+82,Laptop,Core i5 1235U,400,1046,10(8E + 2P),55 W
+83,Laptop,Core i5 8350U,450,944,4(4P),null
+84,Laptop,Core i7 1165G7,588,911,4(4P),null
+85,Laptop,Core 5 330,112,569,6(4E + 2P),35 W
+86,Laptop,Core 5 320,113,566,6(4E + 2P),35 W
