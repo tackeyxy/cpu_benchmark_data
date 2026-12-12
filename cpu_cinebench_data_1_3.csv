@@ -29,10 +29,10 @@
 28,Desktop,Core i5 13500,457,5184,14(8E + 6P),154 W
 29,Desktop,Ryzen 7 9800X3D,708,5087,8(8P),162 W
 30,Desktop,Core i5 14600K,628,4994,14(8E + 6P),181 W
-31,Laptop,Core Ultra 9 285H,506,4879,16(10E + 6P),115 W
-32,Desktop,Ryzen 7 9700X,760,4822,8(8P),142 W
-33,Desktop,Core i7 12700K,597,4728,12(4E + 8P),190 W
-34,Laptop,Core Ultra X7 358H,502,4689,16(12E + 4P),80 W
+31,Laptop,Core Ultra X7 358H,512,4980,16(12E + 4P),80 W
+32,Laptop,Core Ultra 9 285H,506,4879,16(10E + 6P),115 W
+33,Desktop,Ryzen 7 9700X,760,4822,8(8P),142 W
+34,Desktop,Core i7 12700K,597,4728,12(4E + 8P),190 W
 35,Laptop,Core Ultra 9 386H,502,4687,16(12E + 4P),80 W
 36,Laptop,Snapdragon X2 Elite (X2E-84-100),648,4609,12(12P),null
 37,Laptop,Core i7 14700HX,633,4593,20(12E + 8P),157 W
@@ -42,11 +42,11 @@
 41,Laptop,Ryzen AI 9 465,451,4354,10(6E + 4P),null
 42,Laptop,Core i9 9980HK,646,4296,8(8P),null
 43,Laptop,Ryzen 7 8845HS,570,4125,8(8P),null
-44,Laptop,Core Ultra 5 338H,501,3840,12(8E + 4P),80 W
-45,Laptop,Core Ultra 7 155H,544,3749,16(10E + 6P),115 W
-46,Desktop,Ryzen 5 9600X,720,3701,6(6P),142 W
-47,Laptop,Core i7 14650HX,614,3655,16(8E + 8P),157 W
-48,Desktop,Ryzen 7 7700,569,3635,8(8P),142 W
+44,Laptop,Core Ultra 7 155H,544,3749,16(10E + 6P),115 W
+45,Desktop,Ryzen 5 9600X,720,3701,6(6P),142 W
+46,Laptop,Core i7 14650HX,614,3655,16(8E + 8P),157 W
+47,Desktop,Ryzen 7 7700,569,3635,8(8P),142 W
+48,Laptop,Core Ultra 7 366H,495,3601,16(12E + 4P),80 W
 49,Desktop,Ryzen 5 7500F,612,3520,6(6P),null
 50,Laptop,Core i5 13500H,570,3478,12(8E + 4P),95 W
 51,Desktop,Ryzen 7 5800X,483,3448,8(8P),142 W

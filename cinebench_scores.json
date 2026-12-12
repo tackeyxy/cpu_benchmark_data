@@ -272,6 +272,15 @@
   {
     "Ranking":31,
     "Platform":"Laptop",
+    "CPU":"Core Ultra X7 358H",
+    "2026 SingleScore*":"512",
+    "2026 MultiScore**":"4980",
+    "Cores":"16(12E + 4P)",
+    "Max. TDP":"80 W"
+  },
+  {
+    "Ranking":32,
+    "Platform":"Laptop",
     "CPU":"Core Ultra 9 285H",
     "2026 SingleScore*":"506",
     "2026 MultiScore**":"4879",
@@ -279,7 +288,7 @@
     "Max. TDP":"115 W"
   },
   {
-    "Ranking":32,
+    "Ranking":33,
     "Platform":"Desktop",
     "CPU":"Ryzen 7 9700X",
     "2026 SingleScore*":"760",
@@ -288,22 +297,13 @@
     "Max. TDP":"142 W"
   },
   {
-    "Ranking":33,
+    "Ranking":34,
     "Platform":"Desktop",
     "CPU":"Core i7 12700K",
     "2026 SingleScore*":"597",
     "2026 MultiScore**":"4728",
     "Cores":"12(4E + 8P)",
     "Max. TDP":"190 W"
-  },
-  {
-    "Ranking":34,
-    "Platform":"Laptop",
-    "CPU":"Core Ultra X7 358H",
-    "2026 SingleScore*":"502",
-    "2026 MultiScore**":"4689",
-    "Cores":"16(12E + 4P)",
-    "Max. TDP":"80 W"
   },
   {
     "Ranking":35,
@@ -389,15 +389,6 @@
   {
     "Ranking":44,
     "Platform":"Laptop",
-    "CPU":"Core Ultra 5 338H",
-    "2026 SingleScore*":"501",
-    "2026 MultiScore**":"3840",
-    "Cores":"12(8E + 4P)",
-    "Max. TDP":"80 W"
-  },
-  {
-    "Ranking":45,
-    "Platform":"Laptop",
     "CPU":"Core Ultra 7 155H",
     "2026 SingleScore*":"544",
     "2026 MultiScore**":"3749",
@@ -405,7 +396,7 @@
     "Max. TDP":"115 W"
   },
   {
-    "Ranking":46,
+    "Ranking":45,
     "Platform":"Desktop",
     "CPU":"Ryzen 5 9600X",
     "2026 SingleScore*":"720",
@@ -414,7 +405,7 @@
     "Max. TDP":"142 W"
   },
   {
-    "Ranking":47,
+    "Ranking":46,
     "Platform":"Laptop",
     "CPU":"Core i7 14650HX",
     "2026 SingleScore*":"614",
@@ -423,13 +414,22 @@
     "Max. TDP":"157 W"
   },
   {
-    "Ranking":48,
+    "Ranking":47,
     "Platform":"Desktop",
     "CPU":"Ryzen 7 7700",
     "2026 SingleScore*":"569",
     "2026 MultiScore**":"3635",
     "Cores":"8(8P)",
     "Max. TDP":"142 W"
+  },
+  {
+    "Ranking":48,
+    "Platform":"Laptop",
+    "CPU":"Core Ultra 7 366H",
+    "2026 SingleScore*":"495",
+    "2026 MultiScore**":"3601",
+    "Cores":"16(12E + 4P)",
+    "Max. TDP":"80 W"
   },
   {
     "Ranking":49,
